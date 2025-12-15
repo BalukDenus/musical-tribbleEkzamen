@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+ <meta charset="UTF-8">
+ <title>Перевірка числа</title>
+</head>
+<body>
+<input type="text" id="numberInput">
+<script>
+ const input = document.getElementById('numberInput');
+ input.addEventListener('blur', function () {
+ const value = Number(input.value);
+ if (value >= 1 && value <= 100) {
+ input.style.backgroundColor = 'lightgreen';
+ } else {
+ input.style.backgroundColor = 'lightcoral';
+ }
+ });
+</script>
+</body>
+</html>
